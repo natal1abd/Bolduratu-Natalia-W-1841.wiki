@@ -7,7 +7,8 @@ _**Rolul membrului de echipă:**_ Manager proiect
 
 _**Imagine arhitecturala:**_ ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWM0tv6_CZj5RAMiBhCiW1_08qlw8gwQw1_hZtpRSdozqUjpxKBM2plnfCe1ze2CZMNJY&usqp=CAU)
 
-_**Resurse folosite:**_ * https://teaching.alexcoman.com/laboratoare/web/proiecte *  https://wetransfer.com/
+_**Resurse folosite:**_ * https://teaching.alexcoman.com/laboratoare/web/proiecte
+*  https://wetransfer.com/
 
 Stabilit și documentat în GitHub:
 
