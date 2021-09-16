@@ -11,6 +11,13 @@ _**Resurse folosite:**_
 * https://teaching.alexcoman.com/laboratoare/web/proiecte
 *  https://wetransfer.com/
 
-Stabilit și documentat în GitHub:
+_**Stabilit și documentat în GitHub:**_
+
+_*** Limbaj/limbaje de programare folosite: **_ 
+
+* Java
+_**Framework-uri:**_
+
+* Spring Framework
 
 
