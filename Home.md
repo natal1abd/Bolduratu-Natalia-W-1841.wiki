@@ -13,7 +13,7 @@ _**Resurse folosite:**_
 
 _**Stabilit și documentat în GitHub:**_
 
-_*** Limbaj/limbaje de programare folosite: **_ 
+_**Limbaj/limbaje de programare folosite: **_ 
 
 * Java
 
