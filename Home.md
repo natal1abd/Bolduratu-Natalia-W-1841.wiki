@@ -11,7 +11,7 @@ _**Resurse folosite:**_
 * https://teaching.alexcoman.com/laboratoare/web/proiecte
 *  https://wetransfer.com/
 
-_**Stabilit și documentat în GitHub:**_
+_**``Stabilit și documentat în GitHub:``**_
 
 _**Limbaj/limbaje de programare folosite:**_
 
