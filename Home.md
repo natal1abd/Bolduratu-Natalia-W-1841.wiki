@@ -5,4 +5,4 @@ _**Descriere:**_ Să se dezvolte o aplicație Web care să permită utilizatoril
 
 _**Rolul membrului de echipă:**_ Manager proiect
 
-_**Imagine arhitecturala:**_ https://www.clipartmax.com/png/small/281-2810310_png-file-cloud-upload-icon.png
+_**Imagine arhitecturala:**_ ![](https://www.clipartmax.com/png/small/281-2810310_png-file-cloud-upload-icon.png)
