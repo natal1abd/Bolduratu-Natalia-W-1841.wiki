@@ -16,6 +16,7 @@ _**Stabilit și documentat în GitHub:**_
 _*** Limbaj/limbaje de programare folosite: **_ 
 
 * Java
+
 _**Framework-uri:**_
 
 * Spring Framework
